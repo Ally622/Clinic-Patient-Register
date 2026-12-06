@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Clinic Patient Register</string>
+    <string name="app_header">AFYA BORA HEALTH CENTRE</string>
+    <string name="app_subheader">Clinic Patient Register</string>
+    <string name="hint_patient_id">Patient ID (e.g. P0001)</string>
+    <string name="hint_full_name">Full Name</string>
+    <string name="label_gender">Gender</string>
+    <string name="label_female">Female</string>
+    <string name="label_male">Male</string>
+    <string name="hint_age">Age</string>
+    <string name="hint_phone">Phone Number (07XXXXXXXX or 01XXXXXXXX)</string>
+    <string name="label_select_ward">Select Ward</string>
+    <string name="label_currently_admitted">Currently Admitted</string>
+    <string name="label_yes">Yes</string>
+    <string name="btn_add_patient">ADD PATIENT</string>
+    <string name="btn_search_patient">SEARCH PATIENT</string>
+    <string name="btn_update_patient">UPDATE PATIENT</string>
+    <string name="btn_delete_patient">DELETE PATIENT</string>
+    <string name="label_registered_patients">REGISTERED PATIENTS</string>
+
+    <string name="patient_title_format">%1$s - %2$s</string>
+    <string name="patient_details_format">%1$s | Age: %2$d | %3$s | %4$s</string>
+    <string name="status_admitted">Admitted</string>
+    <string name="status_not_admitted">Not Admitted</string>
+</resources>

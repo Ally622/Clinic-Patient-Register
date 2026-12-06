@@ -1,0 +1,33 @@
+﻿# Android build files
+.gradle/
+**/build/
+local.properties
+
+# Android Studio files
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Firebase configuration
+google-services.json
+**/google-services.json
+
+# Signing credentials
+*.jks
+*.keystore
+keystore.properties
+
+# Local environment and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
